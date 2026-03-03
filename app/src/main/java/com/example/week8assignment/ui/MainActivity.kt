@@ -41,21 +41,21 @@ fun TodoScreen(
 ) {
     TodoList(
         modifier = modifier,
-        todos = todoViewModel.todos   // ✅ Richtiges ViewModel-Objekt
+        todos = todoViewModel.todos
     )
 }
 
 @Composable
 fun TodoList(
     modifier: Modifier,
-    todos: List<Todo>   // ✅ Richtiger Typ
+    todos: List<Todo>
 ) {
     LazyColumn(
         modifier = modifier.padding(8.dp)
     ) {
         items(todos) { todo ->
             Text(
-                text = todo.title,   // ✅ Jetzt korrekt
+                text = todo.title,
                 modifier = Modifier.padding(
                     top = 4.dp,
                     bottom = 4.dp

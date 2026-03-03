@@ -18,7 +18,7 @@ class TodoViewModel: ViewModel() {
 
     private fun getTodosList() {
         viewModelScope.launch {
-            var todosApi: TodosApi? = TodosApi.getInstance()
+            var todosApi: TodosApi?
 
             try {
                 todosApi = TodosApi.getInstance()
